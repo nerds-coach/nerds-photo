@@ -1,0 +1,86 @@
+NERDS Photo 0.24.6 for Windows x64 (x86_64-pc-windows-msvc)
+==> cargo build (x86_64-pc-windows-msvc)
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `arc-swap`[0m
+  [1m[96m--> [0mCargo.toml:95:1
+   [1m[96m|[0m
+[1m[96m95[0m [1m[96m|[0m arc-swap = "1"
+   [1m[96m|[0m [1m[93m^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_dependencies` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the workspace dependency `arc-swap`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `craft-heif`[0m
+  [1m[96m--> [0mCargo.toml:60:1
+   [1m[96m|[0m
+[1m[96m60[0m [1m[96m|[0m craft-heif = { git = "https://github.com/storytold/craft-libs", rev = "5645472602bd6021c93542c3706c83d58ee1795d" }
+   [1m[96m|[0m [1m[93m^^^^^^^^^^[0m
+   [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `craft-heif`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `craft-jpeg`[0m
+  [1m[96m--> [0mCargo.toml:64:1
+   [1m[96m|[0m
+[1m[96m64[0m [1m[96m|[0m craft-jpeg = { git = "https://github.com/storytold/craft-libs", rev = "5645472602bd6021c93542c3706c83d58ee1795d" }
+   [1m[96m|[0m [1m[93m^^^^^^^^^^[0m
+   [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `craft-jpeg`
+[1m[93mwarning[0m: workspace (manifest) generated 3 warnings
+[1m[92m    Updating[0m crates.io index
+[1m[93mwarning[0m: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+[1m[93mwarning[0m: patch `hayro-cmap v0.1.0 (https://github.com/storytold/craft-libs?rev=5645472602bd6021c93542c3706c83d58ee1795d#56454726)` was not used in the crate graph
+[1m[93mwarning[0m: patch `hayro-postscript v0.1.0 (https://github.com/storytold/craft-libs?rev=5645472602bd6021c93542c3706c83d58ee1795d#56454726)` was not used in the crate graph
+[1m[93mwarning[0m: patch `krilla v0.8.2 (https://github.com/storytold/craft-libs?rev=5645472602bd6021c93542c3706c83d58ee1795d#56454726)` was not used in the crate graph
+[1m[96mhelp[0m: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+[1m[92m   Compiling[0m photocraft-color v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\color)
+[1m[92m   Compiling[0m photocraft-geom v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\geom)
+[1m[92m   Compiling[0m craft-font-manager v0.1.0 (https://github.com/storytold/craft-libs?rev=5645472602bd6021c93542c3706c83d58ee1795d#56454726)
+[1m[92m   Compiling[0m photocraft-text v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\text)
+[1m[92m   Compiling[0m photocraft-raster v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\raster)
+[1m[92m   Compiling[0m photocraft-raw v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\raw)
+[1m[92m   Compiling[0m photocraft-cli v0.24.6 (D:\a\nerds-photo\nerds-photo\apps\photocraft-cli)
+[1m[92m   Compiling[0m photocraft-ui-egui v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\ui-egui)
+[1m[92m   Compiling[0m photocraft-doc v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\doc)
+[1m[92m   Compiling[0m craft-text v0.1.0 (https://github.com/storytold/craft-libs?rev=5645472602bd6021c93542c3706c83d58ee1795d#56454726)
+[1m[92m   Compiling[0m photocraft-vector v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\vector)
+[1m[92m   Compiling[0m photocraft-compose v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\compose)
+[1m[92m   Compiling[0m craft v0.1.0 (https://github.com/storytold/craft-libs?rev=5645472602bd6021c93542c3706c83d58ee1795d#56454726)
+[1m[92m   Compiling[0m photocraft-algo v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\algo)
+[1m[92m   Compiling[0m photocraft-format v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\format)
+[1m[92m   Compiling[0m photocraft-paint v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\paint)
+[1m[92m   Compiling[0m photocraft-io v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\io)
+[1m[92m   Compiling[0m photocraft-ops v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\ops)
+[1m[92m   Compiling[0m photocraft-plugins v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\plugins)
+[1m[92m   Compiling[0m photocraft-gpu v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\gpu)
+[1m[92m   Compiling[0m photocraft-engine-core v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\engine-core)
+[1m[92m   Compiling[0m photocraft v0.24.6 (D:\a\nerds-photo\nerds-photo\apps\photocraft)
+[1m[92m   Compiling[0m photocraft-engine-paint v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\engine-paint)
+[1m[92m   Compiling[0m photocraft-engine-vector v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\engine-vector)
+[1m[92m   Compiling[0m photocraft-engine v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\engine)
+[1m[92m   Compiling[0m photocraft-automation v0.24.6 (D:\a\nerds-photo\nerds-photo\crates\automation)
+[1m[93mwarning[0m[1m[97m: linker stdout: LINK : warning LNK4199: /DELAYLOAD:windows.data.pdf.dll ignored; no imports found from windows.data.pdf.dll[0m
+  [1m[96m|[0m
+  [1m[96m= [0m[1m[97mnote[0m: `#[warn(linker_messages)]` on by default
+
+[1m[93mwarning[0m: `photocraft-cli` (bin "photocraft-cli") generated 1 warning
+[1m[93mwarning[0m: `photocraft` (bin "photocraft") generated 1 warning (1 duplicate)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 49m 20s
+ok photocraft.exe: x64, PE subsystem 2
+ok photocraft-cli.exe: x64, PE subsystem 3
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-photo\nerds-photo\target\windows-package\x64\photocraft.exe, D:\a\nerds-photo\nerds-photo\target\windows-package\x64\photocraft-cli.exe
+Windows shortcut icon references ok
+==> wix build
+==> MSI shortcut icon validation (ICE50)
+PASS PhotoCraft: 24 scope cases, folder preservation, action sequencing and registry contract. No installation performed.
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-photo\nerds-photo\dist\release\photocraft-0.24.6-windows-x64.msi
+==> photocraft-cli --version
+photocraft-cli 0.24.6 (3d66f4ef4, 2026-12-12)
+
+[32;1mName                                      [0m[32;1m    Length[0m
+[32;1m----                                      [0m [32;1m   ------[0m
+photocraft-0.24.6-windows-x64.msi          171216896
+photocraft-0.24.6-windows-x64-portable.zip 216159247
+photocraft-0.24.6-windows-x64-symbols.zip   10360998
+
