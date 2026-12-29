@@ -2,5 +2,8 @@
   "app": "photocraft",
   "upstream": "storytold/photocraft",
   "name": "NERDS Photo",
-  "upstream_name": "PhotoCraft"
+  "upstream_name": "PhotoCraft",
+  "mac_env": {
+    "CARGO_PROFILE_RELEASE_CODEGEN_UNITS": "16"
+  }
 }
