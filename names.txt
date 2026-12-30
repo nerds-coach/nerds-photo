@@ -1,0 +1,348 @@
+NERDS names: 323 changes, 23 kept, 0 warnings
+
+rust  apps/photocraft-cli/build.rs:37  'PhotoCraft' -> 'NERDS Photo'
+rust  apps/photocraft-cli/build.rs:38  'PhotoCraft command-line interface' -> 'NERDS Photo command-line interface'
+rust  apps/photocraft-cli/build.rs:39  'Learning Machines LLC' -> 'NERDS Craft'
+rust  apps/photocraft-cli/src/actions.rs:119  '`{}` step {}: Photoshop\'s \\"{}\\" ({}) has no PhotoCraft equivalent yet' -> '`{}` step {}: Photoshop\'s \\"{}\\" ({}) has no NERDS Photo equivalent yet'
+rust  apps/photocraft-cli/src/automation.rs:248  "can't find PhotoCraft's settings folder (no home folder; set PHOTOCRAFT_CONFIG_DIR)" -> "can't find NERDS Photo's settings folder (no home folder; set PHOTOCRAFT_CONFIG_DIR)"
+rust  apps/photocraft-cli/src/lib.rs:50  'nightly-v1 is supported only by the PhotoCraft desktop launcher protocol' -> 'nightly-v1 is supported only by the NERDS Photo desktop launcher protocol'
+rust  apps/photocraft/build.rs:80  'PhotoCraft Nightly' -> 'NERDS Photo Nightly'
+rust  apps/photocraft/build.rs:80  'PhotoCraft' -> 'NERDS Photo'
+rust  apps/photocraft/build.rs:81  'PhotoCraft Nightly image editor' -> 'NERDS Photo Nightly image editor'
+rust  apps/photocraft/build.rs:81  'PhotoCraft image editor' -> 'NERDS Photo image editor'
+rust  apps/photocraft/build.rs:82  'Learning Machines LLC' -> 'NERDS Craft'
+rust  apps/photocraft/src/app_dirs.rs:169  'another PhotoCraft is moving crash-recovery autosaves; using {}' -> 'another NERDS Photo is moving crash-recovery autosaves; using {}'
+rust  apps/photocraft/src/crash_guard.rs:14  'PhotoCraft internal error: {info}' -> 'NERDS Photo internal error: {info}'
+rust  apps/photocraft/src/external_svg.rs:193  'AI/PDF/EPS editing also needs an installed VectorCraft CLI to validate display previews' -> 'AI/PDF/EPS editing also needs an installed NERDS Vector CLI to validate display previews'
+rust  apps/photocraft/src/external_svg.rs:250  'VectorCraft was not found. Choose its executable with {OTHER_APPLICATION}' -> 'NERDS Vector was not found. Choose its executable with {OTHER_APPLICATION}'
+rust  apps/photocraft/src/external_svg.rs:446  'VectorCraft was not found. Choose its executable with {OTHER_APPLICATION}' -> 'NERDS Vector was not found. Choose its executable with {OTHER_APPLICATION}'
+kept  apps/photocraft/src/launch_profile.rs:10  const STABLE_DIR_NAMES: &[&str] = &["photocraft", "Photocraft", "PhotoCraft"];
+kept  apps/photocraft/src/launch_profile.rs:67  display_name: "PhotoCraft",
+kept  apps/photocraft/src/main.rs:125  const AGENT_APP_NAME: &str = "PhotoCraft";
+rust  apps/photocraft/src/main.rs:249  'PhotoCraft {}, log file {}' -> 'NERDS Photo {}, log file {}'
+rust  apps/photocraft/src/main.rs:298  'running as a separate PhotoCraft: {reason}' -> 'running as a separate NERDS Photo: {reason}'
+rust  apps/photocraft/src/main.rs:306  'handed {} file(s) to the running PhotoCraft' -> 'handed {} file(s) to the running NERDS Photo'
+rust  apps/photocraft/src/main.rs:313  'PhotoCraft could not confirm that the running window received the files. Check its tabs be' -> 'NERDS Photo could not confirm that the running window received the files. Check its tabs b'
+rust  apps/photocraft/src/main.rs:320  'PhotoCraft' -> 'NERDS Photo'
+rust  apps/photocraft/src/main.rs:329  'starting a separate PhotoCraft: {reason}' -> 'starting a separate NERDS Photo: {reason}'
+rust  apps/photocraft/src/main.rs:344  'Preferences › Performance › Linux display server is set to X11, but this session has no X ' -> 'Preferences › Performance › Linux display server is set to X11, but this session has no X '
+rust  apps/photocraft/src/main.rs:348  'A Flatpak gets an X server only without its Wayland socket. To open PhotoCraft on X11 from' -> 'A Flatpak gets an X server only without its Wayland socket. To open NERDS Photo on X11 fro'
+rust  apps/photocraft/src/main.rs:524  'PhotoCraft launch profile: {error}' -> 'NERDS Photo launch profile: {error}'
+rust  apps/photocraft/src/main.rs:530  'PhotoCraft launch profile: {error}' -> 'NERDS Photo launch profile: {error}'
+rust  apps/photocraft/src/main.rs:535  'PhotoCraft Nightly' -> 'NERDS Photo Nightly'
+rust  apps/photocraft/src/main.rs:550  'PhotoCraft {}' -> 'NERDS Photo {}'
+rust  apps/photocraft/src/main.rs:563  'PhotoCraft {}' -> 'NERDS Photo {}'
+rust  apps/photocraft/src/main.rs:597  'PhotoCraft update helper failed: {e}' -> 'NERDS Photo update helper failed: {e}'
+rust  apps/photocraft/src/main.rs:1049  'The previous PhotoCraft Nightly session did not finish normally. You can report a problem ' -> 'The previous NERDS Photo Nightly session did not finish normally. You can report a problem'
+rust  apps/photocraft/src/main.rs:1053  'PhotoCraft Nightly could not record session health in its private profile. You can still e' -> 'NERDS Photo Nightly could not record session health in its private profile. You can still '
+rust  apps/photocraft/src/main.rs:1058  'PhotoCraft Nightly' -> 'NERDS Photo Nightly'
+rust  apps/photocraft/src/reset_preferences.rs:108  'could not check for a running PhotoCraft: {error}' -> 'could not check for a running NERDS Photo: {error}'
+rust  apps/photocraft/src/reset_preferences.rs:126  'PhotoCraft could not start again: {error}' -> 'NERDS Photo could not start again: {error}'
+rust  apps/photocraft/src/reset_preferences.rs:133  'PhotoCraft is already running, so its preferences were not reset. Quit it, then try again.' -> 'NERDS Photo is already running, so its preferences were not reset. Quit it, then try again'
+rust  apps/photocraft/src/reset_preferences.rs:162  'PhotoCraft' -> 'NERDS Photo'
+rust  apps/photocraft/src/reset_preferences.rs:163  'Reset all PhotoCraft preferences to their defaults? Recent files, presets and saved shortc' -> 'Reset all NERDS Photo preferences to their defaults? Recent files, presets and saved short'
+rust  apps/photocraft/src/reset_preferences.rs:175  'PhotoCraft' -> 'NERDS Photo'
+rust  apps/photocraft/src/services.rs:418  '{message}. PhotoCraft runs as a Flatpak and can only read files in folders it has access t' -> '{message}. NERDS Photo runs as a Flatpak and can only read files in folders it has access '
+rust  apps/photocraft/src/services.rs:1314  "the agent's tools need PhotoCraft's settings folder, and there is none" -> "the agent's tools need NERDS Photo's settings folder, and there is none"
+rust  apps/photocraft/src/single_instance.rs:395  "the running PhotoCraft didn't take the files ({last})" -> "the running NERDS Photo didn't take the files ({last})"
+rust  apps/photocraft/src/single_instance.rs:736  'the running PhotoCraft was not ready for the file request' -> 'the running NERDS Photo was not ready for the file request'
+rust  apps/photocraft/src/single_instance.rs:752  'the running PhotoCraft did not take the files' -> 'the running NERDS Photo did not take the files'
+rust  apps/photocraft/src/single_instance.rs:753  'the running PhotoCraft did not return a file-open receipt' -> 'the running NERDS Photo did not return a file-open receipt'
+rust  apps/photocraft/src/startup_report.rs:41  'PhotoCraft could not start.' -> 'NERDS Photo could not start.'
+rust  apps/photocraft/src/startup_report.rs:49  'PhotoCraft closed unexpectedly. Documents with unsaved changes may be offered for recovery' -> 'NERDS Photo closed unexpectedly. Documents with unsaved changes may be offered for recover'
+rust  apps/photocraft/src/startup_report.rs:79  'PhotoCraft closed unexpectedly' -> 'NERDS Photo closed unexpectedly'
+rust  apps/photocraft/src/startup_report.rs:79  'PhotoCraft could not start' -> 'NERDS Photo could not start'
+rust  apps/photocraft/src/startup_report.rs:87  'PhotoCraft closed unexpectedly' -> 'NERDS Photo closed unexpectedly'
+rust  apps/photocraft/src/startup_report.rs:92  'PhotoCraft could not start' -> 'NERDS Photo could not start'
+rust  apps/photocraft/src/vector_conversion.rs:57  'Embedded AI/PDF/EPS editing needs vectorcraft-cli next to the selected VectorCraft executa' -> 'Embedded AI/PDF/EPS editing needs vectorcraft-cli next to the selected NERDS Vector execut'
+rust  apps/photocraft/src/vector_conversion.rs:59  'VectorCraft CLI must be a regular file' -> 'NERDS Vector CLI must be a regular file'
+rust  apps/photocraft/src/vector_conversion.rs:86  'Cannot start VectorCraft conversion: {e}' -> 'Cannot start NERDS Vector conversion: {e}'
+rust  apps/photocraft/src/vector_conversion.rs:88  'VectorCraft conversion input is unavailable' -> 'NERDS Vector conversion input is unavailable'
+rust  apps/photocraft/src/vector_conversion.rs:101  'VectorCraft could not convert the embedded vector' -> 'NERDS Vector could not convert the embedded vector'
+rust  apps/photocraft/src/vector_conversion.rs:106  'VectorCraft conversion timed out' -> 'NERDS Vector conversion timed out'
+rust  apps/photocraft/src/vector_conversion.rs:117  'VectorCraft did not save a PDF-compatible AI working copy' -> 'NERDS Vector did not save a PDF-compatible AI working copy'
+rust  apps/photocraft/src/vector_conversion.rs:153  'VectorCraft did not return SVG' -> 'NERDS Vector did not return SVG'
+rust  apps/photocraft/src/vector_conversion.rs:182  'VectorCraft conversion responses exceeded the limit' -> 'NERDS Vector conversion responses exceeded the limit'
+rust  apps/photocraft/src/vector_conversion.rs:185  'Invalid VectorCraft conversion response' -> 'Invalid NERDS Vector conversion response'
+rust  apps/photocraft/src/vector_conversion.rs:187  'Missing VectorCraft conversion response' -> 'Missing NERDS Vector conversion response'
+rust  apps/photocraft/src/vector_conversion.rs:189  'VectorCraft could not open or export the embedded vector; original contents were retained' -> 'NERDS Vector could not open or export the embedded vector; original contents were retained'
+rust  crates/automation/src/bridge.rs:223  '{} refused challenge authentication ({e}): it is not PhotoCraft, or a PhotoCraft too old t' -> '{} refused challenge authentication ({e}): it is not NERDS Photo, or a NERDS Photo too old'
+rust  crates/automation/src/bridge.rs:234  "{} did not prove it holds this control token: the token does not match the app's, or the l" -> "{} did not prove it holds this control token: the token does not match the app's, or the l"
+rust  crates/automation/src/in_app.rs:27  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/automation/src/in_app.rs:55  "PhotoCraft doesn't let agents in now: turn on AI agents for PhotoCraft (Preferences › AI I" -> "NERDS Photo doesn't let agents in now: turn on AI agents for NERDS Photo (Preferences › AI"
+rust  crates/automation/src/in_app.rs:67  "can't reach PhotoCraft's tools: {e}" -> "can't reach NERDS Photo's tools: {e}"
+rust  crates/automation/src/in_app.rs:77  "can't reach PhotoCraft's tools" -> "can't reach NERDS Photo's tools"
+rust  crates/automation/src/live.rs:39  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/automation/src/server.rs:777  '`{name}` needs the PhotoCraft desktop app, and this MCP session is running headless: the o' -> '`{name}` needs the NERDS Photo desktop app, and this MCP session is running headless: the '
+rust  crates/automation/src/server.rs:784  '`{name}` needs the PhotoCraft desktop app, and this MCP session is running headless. \\\n   ' -> '`{name}` needs the NERDS Photo desktop app, and this MCP session is running headless. \\\n  '
+rust  crates/automation/src/server.rs:1349  'PhotoCraft restarted (or the session changed) during the batch; this step and the ones aft' -> 'NERDS Photo restarted (or the session changed) during the batch; this step and the ones af'
+rust  crates/automation/src/server/conventions.rs:21  'PhotoCraft image editor. Start with doc_new/doc_open. Discover command ids with command_li' -> 'NERDS Photo image editor. Start with doc_new/doc_open. Discover command ids with command_l'
+rust  crates/automation/src/workspace.rs:304  'automation write refused: `{path}` already exists and is not an image or document file Pho' -> 'automation write refused: `{path}` already exists and is not an image or document file NER'
+rust  crates/engine-core/src/build_info.rs:24  'https://github.com/storytold/photocraft/releases' -> 'https://github.com/nerds-coach/nerds-photo/releases'
+rust  crates/engine-core/src/cmd/actions_edit_cmds.rs:427  '{"confirm":true,"mode":"replace"|"append"} → {set,sets:[names],appended,actions:[names]}. ' -> '{"confirm":true,"mode":"replace"|"append"} → {set,sets:[names],appended,actions:[names]}. '
+rust  crates/engine-core/src/cmd/actions_edit_cmds/library_commands.rs:27  'PhotoCraft Basics' -> 'NERDS Photo Basics'
+rust  crates/engine-core/src/cmd/atn_cmds.rs:118  'PhotoCraft Actions' -> 'NERDS Photo Actions'
+rust  crates/engine-core/src/cmd/atn_cmds.rs:140  'Photoshop step \\"{name}\\" ({event}) has no PhotoCraft equivalent yet; switch it off in the' -> 'Photoshop step \\"{name}\\" ({event}) has no NERDS Photo equivalent yet; switch it off in th'
+rust  crates/engine-core/src/cmd/atn_cmds.rs:162  '{"path":".atn file"?,"data":base64 bytes?,"set":name? (override the file\'s set name),"repl' -> '{"path":".atn file"?,"data":base64 bytes?,"set":name? (override the file\'s set name),"repl'
+rust  crates/engine-core/src/cmd/atn_cmds.rs:172  '{"path":".atn file"? (else the bytes come back as base64 `data`),"set":name? (that set\'s a' -> '{"path":".atn file"? (else the bytes come back as base64 `data`),"set":name? (that set\'s a'
+rust  crates/engine-core/src/cmd/atn_cmds.rs:202  '{"event":id,"name":str,"descriptor":base64?,"nameBytes":base64?,"nameBytesLabel":str?} (a ' -> '{"event":id,"name":str,"descriptor":base64?,"nameBytes":base64?,"nameBytesLabel":str?} (a '
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:163  'invalid PhotoCraft command event: missing descriptor' -> 'invalid NERDS Photo command event: missing descriptor'
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:165  'invalid PhotoCraft command event descriptor' -> 'invalid NERDS Photo command event descriptor'
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:173  'invalid PhotoCraft command event fields' -> 'invalid NERDS Photo command event fields'
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:177  'invalid PhotoCraft command ID' -> 'invalid NERDS Photo command ID'
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:178  'invalid PhotoCraft command parameters text' -> 'invalid NERDS Photo command parameters text'
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:179  'invalid PhotoCraft command parameters JSON' -> 'invalid NERDS Photo command parameters JSON'
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:185  'PhotoCraft command event is not permitted in a portable Actions file' -> 'NERDS Photo command event is not permitted in a portable Actions file'
+rust  crates/engine-core/src/cmd/atn_cmds/convert.rs:639  'step {} of `{}` cannot be stored as a PhotoCraft library event' -> 'step {} of `{}` cannot be stored as a NERDS Photo library event'
+rust  crates/engine-core/src/cmd/automate_cmds.rs:42  'PhotoCraft scripts are JSON or command lists (one command.id {json} per line), not Photosh' -> 'NERDS Photo scripts are JSON or command lists (one command.id {json} per line), not Photos'
+rust  crates/engine-core/src/cmd/automate_cmds.rs:582  '# PhotoCraft droplet: runs the action on the files given (or dropped).' -> '# NERDS Photo droplet: runs the action on the files given (or dropped).'
+rust  crates/engine-core/src/cmd/automate_cmds.rs:881  '{path} is not a PhotoCraft droplet' -> '{path} is not a NERDS Photo droplet'
+kept  crates/engine-core/src/cmd/file_cmds/export.rs:443  craft_cms::lutfile::write_cube_export("PhotoCraft", title, n, !matches!(depth, photocraft_color::SampleType::F32), rows)
+kept  crates/engine-core/src/cmd/file_cmds/export.rs:601  Ok(craft_cms::lutfile::write_cube_export("PhotoCraft", title, n, !matches!(doc.depth, photocraft_color::SampleType::F32), rows))
+rust  crates/engine-core/src/cmd/file_cmds/info.rs:22  'PhotoCraft {}' -> 'NERDS Photo {}'
+rust  crates/engine-core/src/cmd/file_cmds/open.rs:407  '\\"as\\" names no format PhotoCraft reads: {ext:?}' -> '\\"as\\" names no format NERDS Photo reads: {ext:?}'
+kept  crates/engine-core/src/cmd/file_cmds/paths.rs:434  let alternate = parent.join(name.replacen("PhotoCraft", "photocraft", 1));
+rust  crates/engine-core/src/cmd/file_cmds/processing.rs:208  'There were no source files that could be opened by PhotoCraft.' -> 'There were no source files that could be opened by NERDS Photo.'
+rust  crates/engine-core/src/cmd/file_cmds/raw_save_images.rs:86  "PhotoCraft can't write {} files yet" -> "NERDS Photo can't write {} files yet"
+rust  crates/engine-core/src/cmd/file_cmds/raw_save_images.rs:90  'choosing which metadata to keep is not in PhotoCraft yet: leave metadata at all and remove' -> 'choosing which metadata to keep is not in NERDS Photo yet: leave metadata at all and remov'
+rust  crates/engine-core/src/cmd/layer_menu_cmds.rs:1518  '{"layer":id?,"blend":"normal|multiply|…"?,"opacity":0..100?,"fillOpacity":0..100?,"blendIf' -> '{"layer":id?,"blend":"normal|multiply|…"?,"opacity":0..100?,"fillOpacity":0..100?,"blendIf'
+rust  crates/engine-core/src/cmd/preset_import_cmds.rs:721  'the file holds no gradients PhotoCraft can use (noise gradients only)' -> 'the file holds no gradients NERDS Photo can use (noise gradients only)'
+rust  crates/engine-core/src/cmd/print_cmds.rs:2526  '%!PS-Adobe-2.0\\n%%Creator: PhotoCraft\\n' -> '%!PS-Adobe-2.0\\n%%Creator: NERDS Photo\\n'
+rust  crates/engine-core/src/cmd/smart_cmds.rs:111  'can\'t read smart object contents \\"{file_name}\\": PhotoCraft doesn\'t open AI, PDF or EPS a' -> 'can\'t read smart object contents \\"{file_name}\\": NERDS Photo doesn\'t open AI, PDF or EPS '
+rust  crates/engine-core/src/cmd/smart_cmds.rs:734  '{"layer":id?} (the placement returns to 100 % of the current contents\' own size with rotat' -> '{"layer":id?} (the placement returns to 100 % of the current contents\' own size with rotat'
+rust  crates/engine-core/src/cmd/smart_cmds/filters.rs:244  'the {name} smart filter is not supported, so PhotoCraft cannot render it when enabled' -> 'the {name} smart filter is not supported, so NERDS Photo cannot render it when enabled'
+rust  crates/engine-core/src/cmd/smart_cmds/filters.rs:372  "this smart filter isn't implemented in PhotoCraft: it is kept as is (it can only be delete" -> "this smart filter isn't implemented in NERDS Photo: it is kept as is (it can only be delet"
+rust  crates/engine-core/src/cmd/swatch_cmds.rs:488  "{n} swatches use a colour book or colour space PhotoCraft can't show; they are kept (shown" -> "{n} swatches use a colour book or colour space NERDS Photo can't show; they are kept (show"
+rust  crates/engine-core/src/error.rs:138  ' on this machine. This 32-bit build of PhotoCraft can use at most 2 GiB of memory for a fi' -> ' on this machine. This 32-bit build of NERDS Photo can use at most 2 GiB of memory for a f'
+rust  crates/engine-core/src/error.rs:140  ' of the browser version of PhotoCraft. To open it, download the desktop app from {releases' -> ' of the browser version of NERDS Photo. To open it, download the desktop app from {release'
+rust  crates/engine-core/src/installed_profiles.rs:232  'the profile has no colour transform PhotoCraft can use' -> 'the profile has no colour transform NERDS Photo can use'
+rust  crates/engine-core/src/installed_profiles.rs:235  'no profile folder is configured; PhotoCraft stores imported profiles in the Profiles folde' -> 'no profile folder is configured; NERDS Photo stores imported profiles in the Profiles fold'
+rust  crates/engine-core/src/malloc_tuning.rs:56  'PhotoCraft: could not restart with {TRIM_THRESHOLD_VAR} set ({err}); memory of closed docu' -> 'NERDS Photo: could not restart with {TRIM_THRESHOLD_VAR} set ({err}); memory of closed doc'
+kept  crates/engine-core/src/prefs/save_formats.rs:21  ("PhotoCraft", &["pcraft"]),
+rust  crates/engine-core/src/shell_commands.rs:95  'PhotoCraft Website' -> 'NERDS Photo Website'
+rust  crates/engine-core/src/shell_commands.rs:97  'PhotoCraft on GitHub' -> 'NERDS Photo on GitHub'
+rust  crates/engine-core/src/shell_commands.rs:102  'About PhotoCraft' -> 'About NERDS Photo'
+rust  crates/engine-core/src/shortcut_sets.rs:20  'PhotoCraft Defaults' -> 'NERDS Photo Defaults'
+rust  crates/engine-paint/src/cmd/face_cmds.rs:17  "face detection isn't available in the browser version of PhotoCraft; use the desktop app" -> "face detection isn't available in the browser version of NERDS Photo; use the desktop app"
+rust  crates/engine-vector/src/cmd/smart_svg_cmds.rs:145  'these smart-object contents are already open in PhotoCraft' -> 'these smart-object contents are already open in NERDS Photo'
+rust  crates/engine/src/perf_report.rs:71  'PhotoCraft performance report' -> 'NERDS Photo performance report'
+kept  crates/engine/src/perf_report/workloads.rs:278  s.execute("type.create", json!({"x": h / 8, "y": h / 4, "text": "PhotoCraft", "size": (h / 12).max(12)}))?;
+rust  crates/format/src/atomic.rs:733  '; the folder is served by the desktop document portal (Flatpak sandbox), which serves the ' -> '; the folder is served by the desktop document portal (Flatpak sandbox), which serves the '
+rust  crates/format/src/atomic.rs:1030  '. If Controlled folder access is on in Windows Security, allow PhotoCraft under Ransomware' -> '. If Controlled folder access is on in Windows Security, allow NERDS Photo under Ransomwar'
+rust  crates/io/src/abr_map.rs:181  'settings without a PhotoCraft equivalent were ignored: {}' -> 'settings without a NERDS Photo equivalent were ignored: {}'
+kept  crates/io/src/camera_raw_xmp.rs:327  const TOOLKIT: &str = "PhotoCraft";
+rust  crates/io/src/generative_map.rs:56  'version {version} is newer than this PhotoCraft reads' -> 'version {version} is newer than this NERDS Photo reads'
+rust  crates/io/src/lib.rs:1461  'Content Credentials could not be attached: PhotoCraft cannot write them yet, so the file w' -> 'Content Credentials could not be attached: NERDS Photo cannot write them yet, so the file '
+rust  crates/io/src/lib.rs:1506  "XCF is GIMP's own format and PhotoCraft only opens it; save as .pcraft to keep the layers," -> "XCF is GIMP's own format and NERDS Photo only opens it; save as .pcraft to keep the layers"
+rust  crates/io/src/lib.rs:1634  "reopening this {kind} may exceed PhotoCraft's pixel memory limit" -> "reopening this {kind} may exceed NERDS Photo's pixel memory limit"
+rust  crates/io/src/lib.rs:1640  "reopening this {kind} needs an estimated {} of pixel memory, over PhotoCraft's {} automati" -> "reopening this {kind} needs an estimated {} of pixel memory, over NERDS Photo's {} automat"
+rust  crates/io/src/lib.rs:1645  "reopening this {kind} needs an estimated {} of pixel memory, over PhotoCraft's {} import l" -> "reopening this {kind} needs an estimated {} of pixel memory, over NERDS Photo's {} import "
+rust  crates/io/src/memory.rs:258  '. PhotoCraft measured no free memory. Close other apps and try again' -> '. NERDS Photo measured no free memory. Close other apps and try again'
+rust  crates/io/src/pdf/pdfx.rs:236  'PhotoCraft {}' -> 'NERDS Photo {}'
+rust  crates/io/src/pdf/pdfx.rs:286  '<< /Title {} /Creator (PhotoCraft) /Producer {} /CreationDate {date} /ModDate {date} /Trap' -> '<< /Title {} /Creator (NERDS Photo) /Producer {} /CreationDate {date} /ModDate {date} /Tra'
+rust  crates/io/src/png_size.rs:23  'this PNG is {size}; PhotoCraft opens PNGs up to {side}' -> 'this PNG is {size}; NERDS Photo opens PNGs up to {side}'
+rust  crates/io/src/png_size.rs:36  'this PNG is {size}, {} pixels in total ({}); PhotoCraft opens PNGs of up to {} pixels in t' -> 'this PNG is {size}, {} pixels in total ({}); NERDS Photo opens PNGs of up to {} pixels in '
+rust  crates/io/src/psd_export.rs:1306  'the linked file {file_name} is not an image PhotoCraft can open: {e}' -> 'the linked file {file_name} is not an image NERDS Photo can open: {e}'
+rust  crates/io/src/psd_import.rs:670  " (a setting is missing, or it is in a form PhotoCraft doesn't know)" -> " (a setting is missing, or it is in a form NERDS Photo doesn't know)"
+rust  crates/io/src/puppet_map.rs:135  'a Puppet Warp made in PhotoCraft is not written to PSD' -> 'a Puppet Warp made in NERDS Photo is not written to PSD'
+rust  crates/io/src/puppet_map.rs:149  'Puppet Warp pins moved in PhotoCraft are not written to PSD' -> 'Puppet Warp pins moved in NERDS Photo are not written to PSD'
+rust  crates/io/src/puppet_map.rs:153  'the Puppet Warp `{k}` set in PhotoCraft is not written to PSD' -> 'the Puppet Warp `{k}` set in NERDS Photo is not written to PSD'
+rust  crates/io/src/svg.rs:406  "SVG parsing deeper than {INLINE_XML_DEPTH} levels requires the native app's isolated parse" -> "SVG parsing deeper than {INLINE_XML_DEPTH} levels requires the native app's isolated parse"
+rust  crates/io/src/xcf.rs:342  '{} layer(s) use a mode GIMP clips to the layers beneath; where those are transparent GIMP ' -> '{} layer(s) use a mode GIMP clips to the layers beneath; where those are transparent GIMP '
+rust  crates/io/src/xcf.rs:349  'GIMP composites this image in linear light; PhotoCraft composites in gamma-encoded RGB, so' -> 'GIMP composites this image in linear light; NERDS Photo composites in gamma-encoded RGB, s'
+rust  crates/plugins/src/runtime.rs:199  '{msg}; this file looks like {hint} - PhotoCraft plug-ins are WebAssembly modules (.wasm)' -> '{msg}; this file looks like {hint} - NERDS Photo plug-ins are WebAssembly modules (.wasm)'
+rust  crates/raster/src/drives.rs:10  'PhotoCraft Scratch' -> 'NERDS Photo Scratch'
+rust  crates/raw/src/shared.rs:192  'some raw correction opcodes are not applied by PhotoCraft' -> 'some raw correction opcodes are not applied by NERDS Photo'
+rust  crates/raw/src/shared.rs:200  "the raw camera profile's ProfileGainTableMap is not applied by PhotoCraft" -> "the raw camera profile's ProfileGainTableMap is not applied by NERDS Photo"
+rust  crates/ui-base/build.rs:43  '/// (locale, shared catalog, PhotoCraft\'s catalog), one entry per locale; `\\"\\"` for a mis' -> '/// (locale, shared catalog, NERDS Photo\'s catalog), one entry per locale; `\\"\\"` for a mi'
+rust  crates/ui-egui/src/agent_panel.rs:122  'AI agents may not use PhotoCraft now. Let them in Preferences › AI Integrations, then ask ' -> 'AI agents may not use NERDS Photo now. Let them in Preferences › AI Integrations, then ask'
+rust  crates/ui-egui/src/agent_panel.rs:176  'No document is open in PhotoCraft.' -> 'No document is open in NERDS Photo.'
+kept  crates/ui-egui/src/agent_panel.rs:243  "PhotoCraft"
+rust  crates/ui-egui/src/agent_panel.rs:247  'You work in PhotoCraft, an image editor, on the documents open in its window, through Phot' -> 'You work in NERDS Photo, an image editor, on the documents open in its window, through NER'
+rust  crates/ui-egui/src/app/commands.rs:714  'There were no source files that could be opened by PhotoCraft.' -> 'There were no source files that could be opened by NERDS Photo.'
+rust  crates/ui-egui/src/app/commands.rs:1415  'There were no source files that could be opened by PhotoCraft.' -> 'There were no source files that could be opened by NERDS Photo.'
+kept  crates/ui-egui/src/app/framework.rs:419  let mut builder = Host::builder(AppInfo { id: "photocraft", name: "PhotoCraft", version: env!("CARGO_PKG_VERSION") })
+rust  crates/ui-egui/src/dialogs.rs:61  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs.rs:71  'PhotoCraft' -> 'NERDS Photo'
+kept  crates/ui-egui/src/dialogs/alerts.rs:25  const TITLE: &str = "PhotoCraft";
+rust  crates/ui-egui/src/dialogs/alerts.rs:128  'Are you sure you want to reset preferences when quitting PhotoCraft?' -> 'Are you sure you want to reset preferences when quitting NERDS Photo?'
+rust  crates/ui-egui/src/dialogs/auto_blend_ui.rs:109  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/caf_ui/lifecycle.rs:320  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/convert_profile_adjustment_alert.rs:94  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/convert_smart_filters_info.rs:46  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/convert_tool_presets_dialog.rs:61  'PhotoCraft tutorials' -> 'NERDS Photo tutorials'
+rust  crates/ui-egui/src/dialogs/convert_tool_presets_dialog.rs:62  'PhotoCraft tutorials' -> 'NERDS Photo tutorials'
+rust  crates/ui-egui/src/dialogs/convert_tool_presets_dialog.rs:97  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/credits.rs:88  'PhotoCraft website' -> 'NERDS Photo website'
+rust  crates/ui-egui/src/dialogs/credits.rs:97  'PhotoCraft — an open-source, native image editor written in Rust.' -> 'NERDS Photo — an open-source, native image editor written in Rust.'
+rust  crates/ui-egui/src/dialogs/file_ui/print.rs:234  'Printer Properties needs an open PhotoCraft window.' -> 'Printer Properties needs an open NERDS Photo window.'
+rust  crates/ui-egui/src/dialogs/file_ui/print.rs:431  'PhotoCraft Manages Colors' -> 'NERDS Photo Manages Colors'
+rust  crates/ui-egui/src/dialogs/filter_dialog.rs:245  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/filter_dialog.rs:247  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/filter_dialog.rs:1603  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/grayscale_mode_prompt.rs:85  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/grayscale_mode_prompt.rs:109  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/grayscale_mode_prompt.rs:128  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/grayscale_mode_prompt.rs:149  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/image_processor_ui/settings.rs:72  '\\t<?PhotoCraft {CURRENT_SOURCE}?>' -> '\\t<?NERDS Photo {CURRENT_SOURCE}?>'
+kept  crates/ui-egui/src/dialogs/image_processor_ui/settings.rs:135  let current = root.children.iter().any(|node| matches!(node, Node::Pi { target, data } if target == "PhotoCraft" && data == CURRENT_SOURCE))
+kept  crates/ui-egui/src/dialogs/legacy_new_dialog.rs:190  Self::Default => Label::from(words.default_size_named.fill(&[("app", "PhotoCraft")])),
+rust  crates/ui-egui/src/dialogs/manage_plugins.rs:107  "Remove unloads the plug-in and deletes its file if it is in PhotoCraft's own plug-in folde" -> "Remove unloads the plug-in and deletes its file if it is in NERDS Photo's own plug-in fold"
+rust  crates/ui-egui/src/dialogs/mode_change_vibrance.rs:30  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/move_background_prompt.rs:15  'PhotoCraft' -> 'NERDS Photo'
+kept  crates/ui-egui/src/dialogs/new_doc_ui.rs:63  .app_name("PhotoCraft")
+rust  crates/ui-egui/src/dialogs/open_prompt.rs:496  'Little memory would be left after opening this file. Close other apps first, or PhotoCraft' -> 'Little memory would be left after opening this file. Close other apps first, or NERDS Phot'
+rust  crates/ui-egui/src/dialogs/palette.rs:282  'Search PhotoCraft' -> 'Search NERDS Photo'
+rust  crates/ui-egui/src/dialogs/rasterize_prompt.rs:274  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/rasterize_prompt.rs:303  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/rasterize_prompt.rs:367  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/rasterize_prompt.rs:380  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/rasterize_prompt.rs:452  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/rasterize_prompt.rs:507  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/replace_layer_mask_prompt.rs:54  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/replace_vector_mask_prompt.rs:43  'PhotoCraft' -> 'NERDS Photo'
+kept  crates/ui-egui/src/dialogs/screen_picker.rs:63  ScreenColorPicker::new(&mut app.screen_pick, "PhotoCraft").show(ui);
+rust  crates/ui-egui/src/dialogs/shadows_highlights_dialog.rs:173  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/dialogs/shape_dialog.rs:47  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/file_dialog.rs:263  "If you can't see the system file picker, you can continue in PhotoCraft. Its file picker s" -> "If you can't see the system file picker, you can continue in NERDS Photo. Its file picker "
+rust  crates/ui-egui/src/file_dialog.rs:266  'Use PhotoCraft File Picker' -> 'Use NERDS Photo File Picker'
+kept  crates/ui-egui/src/file_dialog/filters.rs:29  ("PhotoCraft", &["pcraft"]),
+rust  crates/ui-egui/src/file_open.rs:569  'Could not open \\"{name}\\" because PhotoCraft does not recognize this type of file.' -> 'Could not open \\"{name}\\" because NERDS Photo does not recognize this type of file.'
+rust  crates/ui-egui/src/file_open.rs:582  'PhotoCraft cannot read \\"{name}\\" as footage.' -> 'NERDS Photo cannot read \\"{name}\\" as footage.'
+rust  crates/ui-egui/src/file_open.rs:584  'PhotoCraft cannot read \\"{name}\\" as footage: {error}' -> 'NERDS Photo cannot read \\"{name}\\" as footage: {error}'
+kept  crates/ui-egui/src/file_open.rs:597  self.framework.dialogs.open(OpenFailureAlert { id, alert: HostedAlert::new(Alert::new("PhotoCraft", failures.join("\n"))) });
+rust  crates/ui-egui/src/gpu_status.rs:156  'PhotoCraft could not save your unsaved work for recovery after a graphics error; save it y' -> 'NERDS Photo could not save your unsaved work for recovery after a graphics error; save it '
+rust  crates/ui-egui/src/gpu_status.rs:260  'PhotoCraft {}' -> 'NERDS Photo {}'
+rust  crates/ui-egui/src/gpu_status.rs:296  'PhotoCraft is using the CPU image compositor. The window may still use your graphics adapt' -> 'NERDS Photo is using the CPU image compositor. The window may still use your graphics adap'
+rust  crates/ui-egui/src/gpu_status.rs:410  'Save your work and restart PhotoCraft to retry GPU acceleration. CPU rendering remains act' -> 'Save your work and restart NERDS Photo to retry GPU acceleration. CPU rendering remains ac'
+rust  crates/ui-egui/src/menus/invoke.rs:363  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/menus/invoke.rs:697  'Choose a format that keeps it, such as PhotoCraft (.pcraft), or save a copy.' -> 'Choose a format that keeps it, such as NERDS Photo (.pcraft), or save a copy.'
+rust  crates/ui-egui/src/menus/invoke.rs:787  'PhotoCraft cannot search for WIA devices yet.' -> 'NERDS Photo cannot search for WIA devices yet.'
+rust  crates/ui-egui/src/menus/invoke.rs:1205  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/menus/invoke.rs:1835  "PhotoCraft can't import theme files yet" -> "NERDS Photo can't import theme files yet"
+rust  crates/ui-egui/src/menus/native_menu.rs:23  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/menus/native_menu.rs:125  'menu: {} is {} on macOS and {} in PhotoCraft; {}' -> 'menu: {} is {} on macOS and {} in NERDS Photo; {}'
+rust  crates/ui-egui/src/menus/workspace_ui.rs:1609  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/notices.rs:127  "Nothing to paste: PhotoCraft can't read the system clipboard here" -> "Nothing to paste: NERDS Photo can't read the system clipboard here"
+rust  crates/ui-egui/src/notices.rs:134  "PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox" -> "NERDS Photo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbo"
+rust  crates/ui-egui/src/notices.rs:137  'To paste from other apps, start PhotoCraft under XWayland: `{command}`' -> 'To paste from other apps, start NERDS Photo under XWayland: `{command}`'
+kept  crates/ui-egui/src/os_window.rs:66  LaunchIdentity::Stable => "PhotoCraft",
+rust  crates/ui-egui/src/os_window.rs:67  'PhotoCraft Nightly' -> 'NERDS Photo Nightly'
+rust  crates/ui-egui/src/panels/actions/files.rs:36  '{n} step has no PhotoCraft equivalent yet' -> '{n} step has no NERDS Photo equivalent yet'
+rust  crates/ui-egui/src/panels/actions/files.rs:37  '{n} steps have no PhotoCraft equivalent yet' -> '{n} steps have no NERDS Photo equivalent yet'
+rust  crates/ui-egui/src/panels/actions/files.rs:125  '{n} step has no PhotoCraft equivalent yet' -> '{n} step has no NERDS Photo equivalent yet'
+rust  crates/ui-egui/src/panels/actions/files.rs:125  '{n} steps have no PhotoCraft equivalent yet' -> '{n} steps have no NERDS Photo equivalent yet'
+rust  crates/ui-egui/src/panels/actions/playback.rs:206  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/panels/brush_panel/brushes.rs:423  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/panels/options_bar/paint.rs:309  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/panels/options_bar/paint.rs:327  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/panels/preset_browser.rs:2102  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/panels/type_panels_ui/spelling.rs:329  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/panels/type_panels_ui/spelling.rs:338  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/perf_report.rs:354  'PhotoCraft times a fixed set of operations on a test picture, first in the background and ' -> 'NERDS Photo times a fixed set of operations on a test picture, first in the background and'
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:346  'PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes' -> 'NERDS Photo sets every type layer with one text engine: it shapes complex scripts and mixe'
+kept  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:842  ui.data_mut(|data| data.insert_temp(range_alert_id(), RangeNotice { title: "PhotoCraft".into(), message, ..Default::default() }));
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1463  'Let PhotoCraft Use:' -> 'Let NERDS Photo Use:'
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1465  'The most memory PhotoCraft may use for open documents, their History and its caches. The o' -> 'The most memory NERDS Photo may use for open documents, their History and its caches. The '
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1579  'Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws th' -> 'Shows how the graphics card is used and chooses the graphics interface NERDS Photo draws t'
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1604  'The graphics interface PhotoCraft draws through; Auto picks one that works here. Applies a' -> 'The graphics interface NERDS Photo draws through; Auto picks one that works here. Applies '
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1751  "PhotoCraft can't keep an appearance of its own yet: these settings apply to all Craft apps" -> "NERDS Photo can't keep an appearance of its own yet: these settings apply to all Craft app"
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1752  "PhotoCraft doesn't follow Contrast and Motion yet." -> "NERDS Photo doesn't follow Contrast and Motion yet."
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1753  "PhotoCraft can't import theme files yet." -> "NERDS Photo can't import theme files yet."
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1754  "PhotoCraft can't remove theme files yet." -> "NERDS Photo can't remove theme files yet."
+kept  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:1868  let name = crate::i18n::fmt(tl!("{app} Edit Log"), &[("app", "PhotoCraft")]);
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:2106  "The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't " -> "The current scratch directory ({path}) doesn't report its free space, so NERDS Photo can't"
+rust  crates/ui-egui/src/prefs/prefs_ui/custom_rows.rs:2161  'You can also change your scratch disks by holding control-alt when launching PhotoCraft.' -> 'You can also change your scratch disks by holding control-alt when launching NERDS Photo.'
+rust  crates/ui-egui/src/prefs/prefs_ui/dialogs.rs:201  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/prefs/prefs_ui/fields.rs:1031  'Memory Usage: Let PhotoCraft Use, Available RAM and Ideal Range' -> 'Memory Usage: Let NERDS Photo Use, Available RAM and Ideal Range'
+rust  crates/ui-egui/src/prefs/prefs_ui/fields.rs:1092  "Reads the pen through the tablet driver's WinTab instead of Windows Ink; turn off Windows " -> "Reads the pen through the tablet driver's WinTab instead of Windows Ink; turn off Windows "
+rust  crates/ui-egui/src/prefs/prefs_ui/fields.rs:1122  "Which color picker opens when you click a color: the system's or PhotoCraft's own." -> "Which color picker opens when you click a color: the system's or NERDS Photo's own."
+rust  crates/ui-egui/src/prefs/prefs_ui/fields.rs:1131  'Painting on a Smart Object or type layer goes into a new layer above it; off, PhotoCraft a' -> 'Painting on a Smart Object or type layer goes into a new layer above it; off, NERDS Photo '
+rust  crates/ui-egui/src/prefs/prefs_ui/fields.rs:1132  'Looks for a newer release once each time PhotoCraft starts.' -> 'Looks for a newer release once each time NERDS Photo starts.'
+rust  crates/ui-egui/src/prefs/prefs_ui/fields.rs:1179  "Uses the system's title bar and window buttons instead of PhotoCraft's own." -> "Uses the system's title bar and window buttons instead of NERDS Photo's own."
+kept  crates/ui-egui/src/prefs/prefs_ui/fields.rs:1319  "adobe" => "PhotoCraft".into(),
+rust  crates/ui-egui/src/prefs/prefs_ui/save.rs:132  'PhotoCraft keeps retrying; until a save succeeds, preference changes are lost when it clos' -> 'NERDS Photo keeps retrying; until a save succeeds, preference changes are lost when it clo'
+rust  crates/ui-egui/src/prefs/prefs_ui/shortcuts.rs:1033  'This change will take effect the next time you start PhotoCraft.' -> 'This change will take effect the next time you start NERDS Photo.'
+rust  crates/ui-egui/src/prefs/prefs_ui/startup.rs:115  'PhotoCraft is using default settings. Changes to preferences and presets stored in config.' -> 'NERDS Photo is using default settings. Changes to preferences and presets stored in config'
+rust  crates/ui-egui/src/prefs/prefs_ui/startup.rs:116  'Quit PhotoCraft and move config.toml out of the settings folder, keeping it as a backup. R' -> 'Quit NERDS Photo and move config.toml out of the settings folder, keeping it as a backup. '
+rust  crates/ui-egui/src/prefs/prefs_ui/startup.rs:152  "The preferences file held values PhotoCraft can't read for {paths}. Those settings are bac" -> "The preferences file held values NERDS Photo can't read for {paths}. Those settings are ba"
+kept  crates/ui-egui/src/smart_svg_ui.rs:231  (Editor::VectorCraft, "vectorCraft", "VectorCraft"),
+rust  crates/ui-egui/src/smart_svg_ui.rs:234  'PhotoCraft (internal editor)' -> 'NERDS Photo (internal editor)'
+rust  crates/ui-egui/src/smart_svg_ui.rs:269  'Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.' -> 'Save to the opened SVG file. Each saved change becomes one undo step in NERDS Photo.'
+rust  crates/ui-egui/src/smart_svg_ui.rs:271  'Save to the opened original-format file. Each saved change becomes one undo step in PhotoC' -> 'Save to the opened original-format file. Each saved change becomes one undo step in NERDS '
+rust  crates/ui-egui/src/tools/analysis/dialogs.rs:229  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/analysis/mod.rs:401  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/analysis/mod.rs:442  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/crop_ui/bar.rs:69  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/option_cells.rs:258  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/option_cells.rs:266  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/perspective_crop_ui.rs:270  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/perspective_crop_ui.rs:336  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/perspective_crop_ui.rs:406  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/retouch_ui/bar/heal.rs:180  'Generative fill is not available in PhotoCraft yet, so the Remove tool fills without gener' -> 'Generative fill is not available in NERDS Photo yet, so the Remove tool fills without gene'
+rust  crates/ui-egui/src/tools/retouch_ui/bar/tone.rs:218  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/shape_options.rs:261  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/tool_reset.rs:51  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/transform_tool/begin.rs:229  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/tools/type_tool/missing_font_alert.rs:38  'PhotoCraft' -> 'NERDS Photo'
+rust  crates/ui-egui/src/update_file_claims.rs:109  'PhotoCraft could not confirm the saved file: {error}. Use Save As to choose an unused file' -> 'NERDS Photo could not confirm the saved file: {error}. Use Save As to choose an unused fil'
+rust  crates/ui-egui/src/update_file_claims.rs:125  'the file changed after PhotoCraft published it' -> 'the file changed after NERDS Photo published it'
+rust  crates/ui-egui/src/update_file_claims.rs:133  'the file changed after PhotoCraft published it' -> 'the file changed after NERDS Photo published it'
+rust  crates/ui-egui/src/update_file_claims.rs:480  'choose an unused PhotoCraft (.pcraft) file for the draft' -> 'choose an unused NERDS Photo (.pcraft) file for the draft'
+rust  crates/ui-egui/src/update_file_claims.rs:668  'the new file must use PhotoCraft format' -> 'the new file must use NERDS Photo format'
+rust  crates/ui-egui/src/update_file_claims.rs:676  'the new file must use PhotoCraft format' -> 'the new file must use NERDS Photo format'
+rust  crates/ui-egui/src/update_file_claims.rs:691  'The file was written. PhotoCraft could not renew its update claim: {error}' -> 'The file was written. NERDS Photo could not renew its update claim: {error}'
+rust  crates/ui-egui/src/update_file_claims.rs:702  'the destination no longer names the file PhotoCraft wrote' -> 'the destination no longer names the file NERDS Photo wrote'
+rust  crates/ui-egui/src/updates_ui.rs:244  'PhotoCraft {version}' -> 'NERDS Photo {version}'
+i18n  locales/ar/photocraft.tsv  (37 lines)
+i18n  locales/az/photocraft.tsv  (28 lines)
+i18n  locales/bs/photocraft.tsv  (31 lines)
+i18n  locales/cs/photocraft.tsv  (25 lines)
+i18n  locales/da/photocraft.tsv  (26 lines)
+i18n  locales/de/photocraft.tsv  (24 lines)
+i18n  locales/el/photocraft.tsv  (24 lines)
+i18n  locales/es/photocraft.tsv  (26 lines)
+i18n  locales/fi/photocraft.tsv  (31 lines)
+i18n  locales/fr/photocraft.tsv  (26 lines)
+i18n  locales/gu/photocraft.tsv  (38 lines)
+i18n  locales/he/photocraft.tsv  (30 lines)
+i18n  locales/hi/photocraft.tsv  (39 lines)
+i18n  locales/hu/photocraft.tsv  (28 lines)
+i18n  locales/id/photocraft.tsv  (22 lines)
+i18n  locales/it/photocraft.tsv  (26 lines)
+i18n  locales/ja/photocraft.tsv  (26 lines)
+i18n  locales/ka/photocraft.tsv  (28 lines)
+i18n  locales/kn/photocraft.tsv  (38 lines)
+i18n  locales/ko/photocraft.tsv  (24 lines)
+i18n  locales/ml/photocraft.tsv  (38 lines)
+i18n  locales/nb/photocraft.tsv  (26 lines)
+i18n  locales/nl/photocraft.tsv  (24 lines)
+i18n  locales/or/photocraft.tsv  (38 lines)
+i18n  locales/pl/photocraft.tsv  (23 lines)
+i18n  locales/pt-br/photocraft.tsv  (28 lines)
+i18n  locales/ro/photocraft.tsv  (29 lines)
+i18n  locales/ru/photocraft.tsv  (26 lines)
+i18n  locales/sk/photocraft.tsv  (31 lines)
+i18n  locales/sr-latn/photocraft.tsv  (28 lines)
+i18n  locales/sv/photocraft.tsv  (26 lines)
+i18n  locales/ta/photocraft.tsv  (26 lines)
+i18n  locales/th/photocraft.tsv  (29 lines)
+i18n  locales/tr/photocraft.tsv  (26 lines)
+i18n  locales/uk/photocraft.tsv  (22 lines)
+i18n  locales/ur/photocraft.tsv  (29 lines)
+i18n  locales/vi/photocraft.tsv  (25 lines)
+i18n  locales/zh-hans/photocraft.tsv  (22 lines)
+i18n  locales/zh-hant/photocraft.tsv  (22 lines)
+win   packaging/windows/install-policy.json  (1 lines)
+win   packaging/windows/nightly-package-tests.ps1  (2 lines)
+win   packaging/windows/nightly.ps1  (2 lines)
+win   packaging/windows/package.ps1  (2 lines)
+win   packaging/windows/photocraft.en-us.wxl  (1 lines)
+win   packaging/windows/photocraft.wxs  (11 lines)
+win   packaging/windows/portable.txt  (4 lines)
+win   packaging/windows/symbols.txt  (4 lines)
+mac   packaging/macos/Info.plist.in  (4 lines)
+mac   packaging/macos/dmg-test.sh  (4 lines)
+mac   packaging/macos/dmg/generate.py  (2 lines)
+mac   packaging/macos/package.sh  (6 lines)
+mac   packaging/macos/verify.sh  (1 lines)
