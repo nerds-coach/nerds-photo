@@ -1,0 +1,10 @@
+total 1187432
+-rw-r--r-- 1 runner runner       529 Dec 30 05:00 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 543618804 Dec 30 05:00 photocraft-0.25.0-macos-universal.dmg
+-rw-r--r-- 1 runner runner 270699212 Dec 30 05:00 photocraft-0.25.0-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner  12264114 Dec 30 05:00 photocraft-0.25.0-windows-x64-symbols.zip
+-rw-r--r-- 1 runner runner 212312064 Dec 30 05:00 photocraft-0.25.0-windows-x64.msi
+-rw-r--r-- 1 runner runner 177022365 Dec 30 05:00 photocraft-cli-0.25.0-macos-universal.zip
+845 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-photo/releases/tag/untagged-2b51536675227e0ab2f1
+https://github.com/nerds-coach/nerds-photo/releases/tag/v0.25.0
